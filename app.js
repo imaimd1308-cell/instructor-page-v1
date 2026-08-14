@@ -1,5 +1,5 @@
 const SHEET_CSV_URL =
-  "https://docs.google.com/spreadsheets/d/1DWGdNUuEKiBONM4WexhokOlg98s1fATSSI2KuX9x7TU/export?format=csv&gid=0";
+  "https://docs.google.com/spreadsheets/d/15gjVxRHg06P6bKInDXzcg5VDxpDjjee701qGmrDWqus/export?format=csv&gid=0";
 
 const columns = {
   visible: "노출",
